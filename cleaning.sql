@@ -1,7 +1,5 @@
--- Semiconductor Supply Chain Intelligence: cleaning logic (SQL equivalents)
--- No rows deleted, no source values changed. Added fields only.
+-- The original Kaggle data source was lost during the project timeline.
 
--- fab_capacity: node band + zero-capacity flag
 SELECT *,
   CASE WHEN process_node_nm <= 7  THEN 'Leading (<=7nm)'
        WHEN process_node_nm <= 28 THEN 'Mature (8-28nm)'
